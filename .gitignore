@@ -1,0 +1,38 @@
+## OS
+.DS_Store
+Thumbs.db
+*.log
+
+## IDE
+.vs/
+.idea/
+.vscode/
+
+## ASP.NET
+**/bin/
+**/obj/
+
+## Angular
+**/node_modules/
+**/dist/
+**/.angular/
+```
+
+---
+
+## Step 4: Your Folder Structure Should Look Like This
+```
+BookManagement/                  ← root folder
+├── .gitignore                   ← root gitignore
+├── BookManagement.API/          ← backend
+│   ├── .gitignore               ← backend gitignore
+│   ├── Controllers/
+│   ├── Models/
+│   ├── Services/
+│   ├── DTOs/
+│   ├── Program.cs
+│   └── BookManagement.API.csproj
+└── book-management-ui/          ← frontend
+    ├── .gitignore               ← frontend gitignore
+    ├── src/
+    └── package.json
